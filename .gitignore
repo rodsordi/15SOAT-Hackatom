@@ -1,0 +1,20 @@
+# IDE / Editor
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build outputs
+target/
+build/
+dist/
+node_modules/
+*.log
